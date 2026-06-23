@@ -1,0 +1,6 @@
+{
+  "name": "Home Manager",
+  "description": "Le copilote intelligent du foyer pour libérer votre charge mentale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
